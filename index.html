@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>家族をないがしろにしていませんか？ 〜フラクタル心理学の視点と実践チェックリスト〜</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Hiragino Sans', 'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif;
+            line-height: 1.8;
+            color: #333;
+            background-color: #fafafa;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+        }
+
+        h1 {
+            color: #2c5aa0;
+            font-size: 2.2em;
+            margin-bottom: 10px;
+            text-align: center;
+            border-bottom: 3px solid #2c5aa0;
+            padding-bottom: 15px;
+        }
+
+        .subtitle {
+            color: #666;
+            font-size: 1.1em;
+            text-align: center;
+            margin-bottom: 30px;
+            font-weight: normal;
+        }
+
+        h2 {
+            color: #2c5aa0;
+            font-size: 1.5em;
+            margin: 40px 0 20px 0;
+            padding-left: 15px;
+            border-left: 5px solid #2c5aa0;
+        }
+
+        h3 {
+            color: #4a6741;
+            font-size: 1.2em;
+            margin: 25px 0 15px 0;
+            padding: 10px 15px;
+            background: #f0f8f0;
+            border-radius: 5px;
+        }
+
+        p {
+            margin-bottom: 15px;
+            text-align: justify;
+        }
+
+        .highlight {
+            background: linear-gradient(transparent 60%, #ffeb3b 60%);
+            font-weight: bold;
+            padding: 2px 4px;
+        }
+
+        .quote {
+            font-weight: bold;
+            color: #2c5aa0;
+            font-size: 1.1em;
+            margin: 20px 0;
+            padding: 15px;
+            background: #f0f4ff;
+            border-left: 4px solid #2c5aa0;
+            border-radius: 0 5px 5px 0;
+        }
+
+        .divider {
+            border: none;
+            height: 2px;
+            background: linear-gradient(to right, transparent, #ddd, transparent);
+            margin: 30px 0;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+            background: white;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        th {
+            background: #2c5aa0;
+            color: white;
+            padding: 15px;
+            text-align: center;
+            font-weight: bold;
+        }
+
+        td {
+            padding: 12px 15px;
+            border-bottom: 1px solid #eee;
+            vertical-align: top;
+        }
+
+        tr:hover {
+            background-color: #f5f5f5;
+        }
+
+        .checkbox-col {
+            text-align: center;
+            width: 60px;
+        }
+
+        .problem-col {
+            width: 40%;
+            color: #d32f2f;
+        }
+
+        .solution-col {
+            color: #388e3c;
+        }
+
+        input[type="checkbox"] {
+            width: 18px;
+            height: 18px;
+            cursor: pointer;
+        }
+
+        .steps {
+            background: #fff3e0;
+            padding: 25px;
+            border-radius: 10px;
+            margin: 20px 0;
+        }
+
+        .step {
+            margin-bottom: 20px;
+            padding: 15px;
+            background: white;
+            border-radius: 8px;
+            border-left: 4px solid #ff9800;
+        }
+
+        .step h4 {
+            color: #ff9800;
+            margin-bottom: 10px;
+            font-size: 1.1em;
+        }
+
+        .summary {
+            background: #e8f5e8;
+            padding: 25px;
+            border-radius: 10px;
+            margin: 30px 0;
+        }
+
+        .summary-item {
+            margin: 15px 0;
+            padding: 10px;
+            background: white;
+            border-radius: 5px;
+            display: flex;
+            align-items: center;
+        }
+
+        .check-icon {
+            color: #4caf50;
+            font-size: 1.2em;
+            margin-right: 10px;
+            font-weight: bold;
+        }
+
+        .final-message {
+            text-align: center;
+            font-size: 1.1em;
+            font-weight: bold;
+            color: #2c5aa0;
+            margin-top: 30px;
+            padding: 20px;
+            background: #f0f4ff;
+            border-radius: 10px;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 20px;
+                margin: 10px;
+            }
+            
+            h1 {
+                font-size: 1.8em;
+            }
+            
+            table {
+                font-size: 0.9em;
+            }
+            
+            .problem-col, .solution-col {
+                width: auto;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>家族をないがしろにしていませんか？</h1>
+        <p class="subtitle">〜フラクタル心理学の視点と実践チェックリスト〜</p>
+
+        <hr class="divider">
+
+        <h2>はじめに</h2>
+        <div class="quote">
+            「家族だから、何をしても許される」<br>
+            「親なんだから、やって当然」
+        </div>
+        
+        <p>あなたも、そんな気持ちを無意識に持っていませんか？</p>
+        
+        <p>外では礼儀正しく振る舞えるのに、家ではつい甘えたり、依存したり…。<br>
+        それが行き過ぎると、家族をないがしろにし、知らず知らずのうちに傷つけてしまうのです。</p>
+        
+        <p class="highlight">フラクタル心理学の観点から見ると、家族への態度は自分の心の成熟度を映す鏡。</p>
+        
+        <p>今日はそのメカニズムと、気づきから修正につなげるためのチェックリストをご紹介します。</p>
+
+        <h2>なぜ気が付かないのか？</h2>
+        <p>フラクタル心理学では、心には<strong>「子ども心」と「大人心」</strong>があると考えます。</p>
+
+        <h3>子ども心のままでは…</h3>
+        <ul style="margin-left: 20px; margin-bottom: 15px;">
+            <li>「親はやって当然」「家族は察してくれるはず」と依存や甘えが強く、</li>
+            <li>自分が家族をないがしろにしていることに気づけません。</li>
+        </ul>
+
+        <h3>大人心が育つと…</h3>
+        <ul style="margin-left: 20px; margin-bottom: 15px;">
+            <li>「親も一人の人間」「家族にも気持ちがある」と理解でき、</li>
+            <li>初めて「自分の態度は正しかったか？」と振り返れるようになります。</li>
+        </ul>
+
+        <p class="highlight">つまり、気づけないのは「未熟さのサイン」なのです。</p>
+
+        <h2>気が付くにはどうしたらいいのか？</h2>
+        <p>自分の態度を客観的に見ることは難しいもの。</p>
+        
+        <p>そこで役立つのが<span class="highlight">具体的な行動に照らして振り返るチェックリスト</span>です。</p>
+        
+        <ul style="margin-left: 20px; margin-bottom: 15px;">
+            <li>「ありがとうと言えていなかった」</li>
+            <li>「家族に八つ当たりしていた」</li>
+        </ul>
+        
+        <p>と行動ベースで振り返ることで、初めて「自分は家族をないがしろにしていた」と気づくことができます。</p>
+
+        <h2>どうして気づいたほうがいいのか？</h2>
+        <p>今は気づかなくても、そのまま続けていけば必ず<span class="highlight">未来の罪悪感</span>に変わります。</p>
+        
+        <ul style="margin-left: 20px; margin-bottom: 15px;">
+            <li>「どうしてあの時、感謝を言わなかったんだろう」</li>
+            <li>「親にあんな態度を取ってしまった」</li>
+        </ul>
+        
+        <p>この罪悪感は、やがて<span class="highlight">「自分は幸せになってはいけない」という無意識の制限</span>となり、人生全体に影響します。</p>
+        
+        <p>だからこそ、今のうちに気づき、修正することが大切。<br>
+        <strong>未来の罪悪感を防ぎ、幸せを素直に受け取れる心を育てましょう。</strong></p>
+
+        <h2>家族をないがしろにする行動と修正例（チェックリスト）</h2>
+
+        <h3>1. 行動編</h3>
+        <table>
+            <thead>
+                <tr>
+                    <th class="checkbox-col">チェック</th>
+                    <th class="problem-col">問題行動</th>
+                    <th class="solution-col">修正方法</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr><td class="checkbox-col"><input type="checkbox"></td><td class="problem-col">家で乱暴な言葉を使った</td><td class="solution-col">→ 家族にも丁寧な言葉を使う</td></tr>
+                <tr><td class="checkbox-col"><input type="checkbox"></td><td class="problem-col">家族の話をスマホを見ながら流した</td><td class="solution-col">→ 手を止め、目を見て聞く</td></tr>
+                <tr><td class="checkbox-col"><input type="checkbox"></td><td class="problem-col">ご飯を作ってもらっても「ありがとう」を言わなかった</td><td class="solution-col">→ 必ず感謝を伝える</td></tr>
+                <tr><td class="checkbox-col"><input type="checkbox"></td><td class="problem-col">掃除・洗濯・食事を「当たり前」と思った</td><td class="solution-col">→ 「ありがとう」を言葉にする</td></tr>
+                <tr><td class="checkbox-col"><input type="checkbox"></td><td class="problem-col">家族の食べ物を勝手に食べたり飲んだりした</td><td class="solution-col">→ 確認してから食べ、補充する</td></tr>
+                <tr><td class="checkbox-col"><input type="checkbox"></td><td class="problem-col">家族の持ち物を勝手に捨てたりあげたりした</td><td class="solution-col">→ 持ち主の許可を得る</td></tr>
+                <tr><td class="checkbox-col"><input type="checkbox"></td><td class="problem-col">借りたものを返さなかった</td><td class="solution-col">→ 期限を決めて必ず返す</td></tr>
+                <tr><td class="checkbox-col"><input type="checkbox"></td><td class="problem-col">約束を気分でドタキャンした</td><td class="solution-col">→ 家族との約束も守る</td></tr>
+                <tr><td class="checkbox-col"><input type="checkbox"></td><td class="problem-col">ご飯に文句を言った</td><td class="solution-col">→ 文句を言う代わりに自分で作る</td></tr>
+                <tr><td class="checkbox-col"><input type="checkbox"></td><td class="problem-col">洗濯してもらった服を片づけなかった</td><td class="solution-col">→ 自分のものは自分で片づける</td></tr>
+                <tr><td class="checkbox-col"><input type="checkbox"></td><td class="problem-col">頼まれた手伝いに文句を言った／やらなかった</td><td class="solution-col">→ 家族の一員として当たり前に協力する</td></tr>
+                <tr><td class="checkbox-col"><input type="checkbox"></td><td class="problem-col">家で八つ当たりした</td><td class="solution-col">→ ストレスは自分で処理し、家族にぶつけない</td></tr>
+                <tr><td class="checkbox-col"><input type="checkbox"></td><td class="problem-col">親のしつけに反発していた</td><td class="solution-col">→ 意図を理解し、感謝を伝える</td></tr>
+                <tr><td class="checkbox-col"><input type="checkbox"></td><td class="problem-col">門限を破り、心配をかけた</td><td class="solution-col">→ 責任ある行動を選ぶ</td></tr>
+            </tbody>
+        </table>
+
+        <h3>2. お金編</h3>
+        <table>
+            <thead>
+                <tr>
+                    <th class="checkbox-col">チェック</th>
+                    <th class="problem-col">問題行動</th>
+                    <th class="solution-col">修正方法</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr><td class="checkbox-col"><input type="checkbox"></td><td class="problem-col">学費や生活費を「当然」と思った</td><td class="solution-col">→ 支援は当然ではないと理解し、感謝する</td></tr>
+                <tr><td class="checkbox-col"><input type="checkbox"></td><td class="problem-col">学費を払ってもらって勉強を怠けた</td><td class="solution-col">→ 犠牲に応えるために努力する</td></tr>
+                <tr><td class="checkbox-col"><input type="checkbox"></td><td class="problem-col">大人になっても実家で親に世話をさせ続けた</td><td class="solution-col">→ 生活費を負担するか、自立する</td></tr>
+                <tr><td class="checkbox-col"><input type="checkbox"></td><td class="problem-col">親に借金をして返さなかった</td><td class="solution-col">→ 親にも必ず返済し、信頼を守る</td></tr>
+                <tr><td class="checkbox-col"><input type="checkbox"></td><td class="problem-col">親が買ってくれた物を粗末に扱った</td><td class="solution-col">→ 大切に使い、粗末にしたら責任を取る</td></tr>
+            </tbody>
+        </table>
+
+        <h3>3. 人のせい編</h3>
+        <table>
+            <thead>
+                <tr>
+                    <th class="checkbox-col">チェック</th>
+                    <th class="problem-col">問題行動</th>
+                    <th class="solution-col">修正方法</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr><td class="checkbox-col"><input type="checkbox"></td><td class="problem-col">勉強しなかったのに「親のせい」と言った</td><td class="solution-col">→ 「やらなかったのは自分」と認める</td></tr>
+                <tr><td class="checkbox-col"><input type="checkbox"></td><td class="problem-col">自分の失敗を親に謝らせた</td><td class="solution-col">→ 自分の責任は自分で謝る</td></tr>
+                <tr><td class="checkbox-col"><input type="checkbox"></td><td class="problem-col">今の自分を「親のせい」と思った</td><td class="solution-col">→ 原因を親に求めず、自分で修正する</td></tr>
+                <tr><td class="checkbox-col"><input type="checkbox"></td><td class="problem-col">「もっといい環境なら成功した」と思った</td><td class="solution-col">→ 今ある環境で工夫する</td></tr>
+                <tr><td class="checkbox-col"><input type="checkbox"></td><td class="problem-col">「母親なんだから当然」「父親なんだから当然」と考えた</td><td class="solution-col">→ 親を召使い扱いせず、自分でやる</td></tr>
+                <tr><td class="checkbox-col"><input type="checkbox"></td><td class="problem-col">「家族なんだから察してくれるはず」と思った</td><td class="solution-col">→ 察してもらうのをやめ、自分のことは自分でやる</td></tr>
+            </tbody>
+        </table>
+
+        <h2>気づいたときに実践する３ステップ</h2>
+        <p>チェックがついたら、次の３つをやってみましょう。</p>
+
+        <div class="steps">
+            <div class="step">
+                <h4>ステップ1：心の中で謝罪する</h4>
+                <p>「ごめんなさい」と素直に思う。</p>
+            </div>
+            
+            <div class="step">
+                <h4>ステップ2：間違いを認める</h4>
+                <p>具体的にどんな行為が間違いだったのかを理解する。<br>
+                <strong>例：</strong> 「ありがとうを言わなかった」「八つ当たりした」など。</p>
+            </div>
+            
+            <div class="step">
+                <h4>ステップ3：未来の行動を決める</h4>
+                <p>これからどのような行動をとるのかを決める。<br>
+                依存や傲慢さ、怠慢さをやめ、自立して家族や社会に恩返しする方向で考える。</p>
+            </div>
+        </div>
+
+        <h2>まとめ</h2>
+        <div class="summary">
+            <div class="summary-item">
+                <span class="check-icon">✓</span>
+                <span><strong>気づかないのは「子ども心」のままだから</strong></span>
+            </div>
+            
+            <div class="summary-item">
+                <span class="check-icon">✓</span>
+                <span><strong>気づくには「具体的な行動をチェック」すること</strong></span>
+            </div>
+            
+            <div class="summary-item">
+                <span class="check-icon">✓</span>
+                <span><strong>気づいた方がいいのは「未来の罪悪感を防ぎ、幸せを受け取る心を育てるため」</strong></span>
+            </div>
+        </div>
+
+        <div class="final-message">
+            家族を大切にすることは、相手のためだけでなく、<br>
+            自分自身が幸せになるための条件作りでもあります。
+        </div>
+    </div>
+</body>
+</html>
